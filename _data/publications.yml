@@ -1,5 +1,17 @@
 main:
 
+  - title: "Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models"
+    authors: Yao Fu, Kanglei Zhou, <strong>Ziyi Chang</strong>, Liyuan Wang
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
+    year: 2027
+    type: Conference
+    topics: Trustworthy AI, Motion Modelling, Generative AI
+    pdf: https://arxiv.org/pdf/2612.31264
+    page: https://arxiv.org/abs/2612.31264
+    bibtex: ./assets/bib/fu2027whose.txt
+    image: ./assets/img/upcoming.png
+    
   - title: "Quality-Preserving Imperceptible Adversarial Attack on Skeleton-based Human Action Recognition"
     authors: <strong>Ziyi Chang</strong>, Kanglei Zhou, Xiaohui Liang, Hubert P. H. Shum
     conference_short: IEEE TCSVT
