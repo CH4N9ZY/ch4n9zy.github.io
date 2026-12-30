@@ -9,9 +9,9 @@ layout: homepage
 
 ## About Me
 
-I am a Postdoctoral Researcher at Inria Rennes and an incoming Bienvenüe+ MSCA-COFUND Fellow. My research develops computational models for socially intelligent virtual humans, embodied agents, and dense crowds, with a focus on multi-character interaction, crowd dynamics, generative motion modelling, and human-centred AI.
+I am a MSCA Fellow and a Postdoctoral Researcher at Inria Rennes. My research develops computational models for socially intelligent virtual humans, embodied agents, and dense crowds, with a focus on multi-character interaction, crowd dynamics, generative motion modelling, and human-centred AI.
 
-From November 2026, I will lead <a href="{{ '/projects/growd/' | relative_url }}"><strong>GROWD</strong></a> (Generative Modelling of Dense Crowds under Multiscale Observations), a 24-month Bienvenüe+ MSCA-COFUND Fellowship project hosted by the VirtUs team at Inria Rennes. The project extends my previous work in multi-character interaction synthesis and generative human motion toward probabilistic, data-informed modelling of dense crowd dynamics.
+From December 2026, I will lead <a href="{{ '/projects/growd/' | relative_url }}"><strong>GROWD</strong></a> (Generative Modelling of Dense Crowds under Multiscale Observations), a 24-month MSCA Fellowship project hosted by the VirtUs team at Inria Rennes. The project extends my previous work in multi-character interaction synthesis and generative human motion toward probabilistic, data-informed modelling of dense crowd dynamics.
 
 <div class="fellowship-card">
   <h3>For Prospective Collaboration</h3>
@@ -20,15 +20,16 @@ From November 2026, I will lead <a href="{{ '/projects/growd/' | relative_url }}
 
 ## Research Interests
 
-- **Research Vision:** Data-informed and trustworthy generative models for virtual humans, embodied agents, and dense crowds
-- **Core Themes:** Dense crowd dynamics, multi-character interaction, crowd-aware behaviour, trustworthy motion intelligence, human-robot and human-agent interaction
-- **Methods:** Generative and diffusion models, multiscale representation learning, probabilistic modelling, adversarial robustness, physics-based and data-driven animation
+- **Research Vision:** Data-Driven and Trustworthy World Models for Humans, Robots, and Interactions
+- **Core Themes:** World Model, Character Animation, Multi-Character Interaction, Crowd Simulation, Adversarial Robustness
+- **Methods:** Generative Modelling, Physics-based Modelling
 
 ## News
 
 <ul>
   <!-- <li><b>[Pinned]</b> I'm <a style="color: rgb(252, 151, 0)"><b>open to work</b></a> now.</li> -->
-  <li><b>[July 2026]</b> I have been selected as an incoming <a style="color: rgb(252, 151, 0)"><b>Bienvenüe+ MSCA-COFUND Fellow</b></a> for <b>GROWD</b>, a 24-month independent research programme on generative modelling of dense crowds under multiscale observations at Inria Rennes.</li>
+  <li><b>[Dec 2026]</b> Our paper about the reasoning of moving objects and camera by LLM is accepted by <a style="color: rgb(252, 151, 0)"><b>ICLR 2027</b></a>.</li>
+  <li><b>[July 2026]</b> I have been selected as an incoming <a style="color: rgb(252, 151, 0)"><b>MSCA Fellow</b></a> for <b>GROWD</b>, a 24-month independent research programme on generative modelling of dense crowds under multiscale observations at Inria Rennes.</li>
   <li><b>[May 2026]</b> Our paper about adversarial attack on human motions is accepted by <a style="color: rgb(252, 151, 0)"><b>IEEE TCSVT</b></a>.</li>
   <li><b>[Mar. 2026]</b> I joined Virtus team led by <a href="https://scholar.google.com/citations?user=2Ophoa4AAAAJ&hl=en" target="_blank">Julien Pettre</a> at Inria Rennes as a postdoctoral researcher.</li>
   <li><b>[Feb. 2026]</b> Our paper about human-robot interaction is accepted by <a style="color: rgb(252, 151, 0)"><b>IEEE ICHMS 2026</b></a>.</li>
